@@ -57,7 +57,7 @@ export function dedicatedWalletConnector({ chains, options }: DedicatedWalletCon
   const registerProviderEventListeners = (
     provider: RPCProviderModule,
     onChainChanged: (chain: string) => void,
-    onDisconnect: () => void
+    onDisconnect: () => void,
   ) => {
     if (provider.on) {
       provider.on('accountsChanged', onAccountsChanged);
@@ -79,7 +79,7 @@ export function dedicatedWalletConnector({ chains, options }: DedicatedWalletCon
   const getUserDetailsByForm = async (
     enableSMSLogin: boolean,
     enableEmailLogin: boolean,
-    oauthProviders: OAuthProvider[]
+    oauthProviders: OAuthProvider[],
   ): Promise<UserDetails> => {
     const output: UserDetails = (await createModal({
       accentColor: options.accentColor,

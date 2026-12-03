@@ -45,11 +45,11 @@
     "prettier": "^3.3.3",
     "typescript": "^5.0.4",
     "typescript-eslint": "^8.23.0",
-    "viem": "2.31.0"
+    "viem": "2.58.8"
   },
   "peerDependencies": {
     "localforage": ">=1.7.4",
-    "viem": "2.31.0"
+    "viem": "2.58.8"
   },
   "files": [
     "dist",
